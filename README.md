@@ -4,6 +4,13 @@ A clean, bilingual (Arabic / English) personal **expense tracker** built with Ne
 
 تطبيق بسيط لتتبّع المصاريف الشخصية، يدعم العربية والإنجليزية. كل البيانات تُحفظ محليًا في متصفّحك — بدون تسجيل دخول وبدون خادم.
 
+### 🔗 Live demo · تجربة مباشرة
+
+**[expense-tracker-zeta-two-44.vercel.app](https://expense-tracker-zeta-two-44.vercel.app/)**
+
+It's a PWA — open the link on your phone and choose **"Add to Home Screen"** to install it as an app.
+التطبيق يدعم التثبيت: افتح اللينك على موبايلك واختَر **«إضافة إلى الشاشة الرئيسية»** عشان تثبّته كأبليكيشن.
+
 ## ✨ Features
 
 - ➕ Add, edit, and delete expenses with 9 categories
@@ -15,6 +22,7 @@ A clean, bilingual (Arabic / English) personal **expense tracker** built with Ne
 - 🌐 Arabic / English toggle with full RTL ↔ LTR support
 - 🌙 Dark / light theme
 - 📥 Export to CSV (UTF-8 BOM, opens correctly in Excel with Arabic)
+- 📱 Installable PWA — add to your home screen and use it like a native app
 - 💾 Persists in `localStorage` — your data stays on your device
 
 ## 🛠️ Tech stack
@@ -40,6 +48,16 @@ Then open [http://localhost:3000](http://localhost:3000).
 npm run build
 npm run start
 ```
+
+## 📲 Install as an app (PWA)
+
+1. Open the [live demo](https://expense-tracker-zeta-two-44.vercel.app/) in Chrome (Android) or Safari (iOS).
+2. Open the browser menu → **Add to Home Screen**.
+3. Launch it from your home screen — it opens full-screen, with its own icon, and works offline.
+
+## ☁️ Deploy your own
+
+Push the repo to GitHub and import it on [Vercel](https://vercel.com/new) — it auto-detects Next.js, no configuration needed. Every push to `master` redeploys automatically.
 
 ## License
 
