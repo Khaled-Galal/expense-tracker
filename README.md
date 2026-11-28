@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# مصاريفي · My Expenses
 
-## Getting Started
+A clean, bilingual (Arabic / English) personal **expense tracker** built with Next.js. All data lives in your browser — no account, no backend.
 
-First, run the development server:
+تطبيق بسيط لتتبّع المصاريف الشخصية، يدعم العربية والإنجليزية. كل البيانات تُحفظ محليًا في متصفّحك — بدون تسجيل دخول وبدون خادم.
+
+## ✨ Features
+
+- ➕ Add, edit, and delete expenses with 9 categories
+- 📊 Monthly summary + spending-by-category breakdown
+- 📈 Monthly spending bar chart (tap a bar to filter that month)
+- 🐷 Monthly budget with an over-budget / near-limit alert
+- 💱 Currency picker (SAR, EGP, AED, KWD, QAR, USD, EUR, GBP)
+- 🔍 Search and filter by month and category
+- 🌐 Arabic / English toggle with full RTL ↔ LTR support
+- 🌙 Dark / light theme
+- 📥 Export to CSV (UTF-8 BOM, opens correctly in Excel with Arabic)
+- 💾 Persists in `localStorage` — your data stays on your device
+
+## 🛠️ Tech stack
+
+- [Next.js 16](https://nextjs.org/) (App Router, Turbopack)
+- React + TypeScript
+- Tailwind CSS v3 + [shadcn/ui](https://ui.shadcn.com/)
+- [lucide-react](https://lucide.dev/) icons
+- [next-themes](https://github.com/pacocoursey/next-themes)
+
+## 🚀 Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
